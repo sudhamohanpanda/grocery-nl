@@ -60,7 +60,7 @@ async def run_comparison(
     items: list[ShoppingItem],
     *,
     max_turns: int = 30,
-    max_budget_usd: float = 1.0,
+    max_budget_usd: float = 0.2,
     audit_path: Path = Path("price_audit.jsonl"),
     debug: bool = False,
 ) -> RunResult:

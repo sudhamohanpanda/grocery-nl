@@ -88,6 +88,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--audit", type=Path, default=Path("price_audit.jsonl"))
     parser.add_argument("--debug", action="store_true", help="log hook input keys to the audit file")
     args = parser.parse_args(argv)
+    print ({args.list})
+    print ({args.item})
 
     try:
         items = load_items(args.list, args.item)

@@ -363,3 +363,9 @@
 {"ts": "2026-12-27T15:32:06+00:00", "event": "denied", "tool": "mcp__grocery-tools__search_ah_products", "reason": "Search budget for this run is used up. Answer from the results already gathered.", "tool_use_id": "toolu_019kNiRYHnybVnaYXuPK1fAM"}
 {"ts": "2026-12-27T15:32:07+00:00", "event": "debug_pre", "tool": "mcp__grocery-tools__search_vomar_products", "input_keys": ["agent_id", "agent_type", "context_window", "cwd", "effort", "hook_event_name", "mcp_server", "model", "permission_mode", "prompt_id", "session_id", "tool_input", "tool_name", "tool_use_id", "transcript_path"]}
 {"ts": "2026-12-27T15:32:07+00:00", "event": "denied", "tool": "mcp__grocery-tools__search_vomar_products", "reason": "Search budget for this run is used up. Answer from the results already gathered.", "tool_use_id": "toolu_011XKKLtgmnrT4TUXPEkDnDt"}
+{"ts": "2026-12-27T20:13:22+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_ah_products", "tool_use_id": "toolu_01X9HosexDhtc6Pb26jbUsKx"}
+{"ts": "2026-12-27T20:13:22+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_vomar_products", "tool_use_id": "toolu_01BiT541yMdxwGAKs3LqNxmT"}
+{"ts": "2026-12-27T20:13:28+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_ah_products", "tool_use_id": "toolu_01RNxy8PMr23viqsjv8anj9R"}
+{"ts": "2026-12-27T20:13:29+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_ah_products", "tool_use_id": "toolu_01REXoFW1AgxPshduLmYRJtT"}
+{"ts": "2026-12-27T20:13:30+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_vomar_products", "tool_use_id": "toolu_01Tv3tRHHqFnhs92SRvLgmjJ"}
+{"ts": "2026-12-27T20:13:31+00:00", "event": "malformed", "tool": "mcp__grocery-tools__search_vomar_products", "tool_use_id": "toolu_019Q2TRR6TRwL5phkJ2emCCh"}
